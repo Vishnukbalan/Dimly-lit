@@ -1,0 +1,16 @@
+{
+  "name": "LumenRead Lamp",
+  "short_name": "LumenRead",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#e8bd10",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/616/616428.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
